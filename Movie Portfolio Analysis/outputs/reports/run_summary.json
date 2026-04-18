@@ -1,0 +1,17 @@
+﻿{
+    "generated_at_utc":  "2026-04-07T22:30:03.783919+00:00",
+    "rows_raw_movies":  45463,
+    "rows_modeled_movies":  45433,
+    "rows_filtered_movies":  6035,
+    "filter_pass_rate_pct":  13.28,
+    "data_directory":  "data/raw",
+    "chart_count":  31,
+    "chart_manifest":  "outputs/charts/chart_manifest.csv",
+    "chart_selection_csv":  "outputs/reports/chart_selection_plan.csv",
+    "chart_selection_md":  "outputs/reports/chart_selection_plan.md",
+    "bias_report":  "outputs/reports/bias_limitations_report.md",
+    "executive_summary":  "outputs/reports/executive_summary.md",
+    "executive_key_findings":  "outputs/reports/executive_key_findings.csv",
+    "slide_content":  "outputs/slides/executive_presentation_15_slides.md",
+    "analysis_table_count":  63
+}

@@ -1,0 +1,31 @@
+dimension,category,raw_pct,filtered_pct,gap_pct_points,representation_flag,risk_if_unaddressed
+Audience Confidence Tier,High,6.473,48.633,42.16,Overrepresented,High
+Audience Confidence Tier,Moderate,79.299,46.346,-32.953,Underrepresented,High
+Audience Confidence Tier,Low,13.561,0.0,-13.561,Underrepresented,Medium
+Audience Confidence Tier,Very High,0.667,5.021,4.354,Balanced,Low
+Budget Band,Unknown,80.455,27.821,-52.634,Underrepresented,High
+Budget Band,Mid,6.46,34.532,28.072,Overrepresented,High
+Budget Band,Low,7.083,17.332,10.249,Overrepresented,Medium
+Budget Band,High,1.58,11.135,9.555,Overrepresented,Medium
+Budget Band,Blockbuster,0.726,5.435,4.709,Balanced,Low
+Budget Band,Micro,3.696,3.745,0.049,Balanced,Low
+Original Language,en,70.986,86.628,15.642,Overrepresented,High
+Original Language,Other,7.946,2.022,-5.924,Underrepresented,Low
+Original Language,it,3.365,1.674,-1.692,Balanced,Low
+Original Language,de,2.375,0.795,-1.58,Balanced,Low
+Original Language,ru,1.818,0.249,-1.57,Balanced,Low
+Original Language,ja,2.965,1.806,-1.159,Balanced,Low
+Original Language,es,2.188,1.06,-1.127,Balanced,Low
+Original Language,hi,1.118,0.182,-0.936,Balanced,Low
+Original Language,zh,0.9,0.331,-0.569,Balanced,Low
+Original Language,fr,5.362,4.805,-0.556,Balanced,Low
+Original Language,ko,0.977,0.447,-0.53,Balanced,Low
+Release Decade,2010,28.158,36.52,8.362,Overrepresented,Medium
+Release Decade,2000,24.641,31.483,6.842,Overrepresented,Low
+Release Decade,Other,4.794,0.679,-4.115,Balanced,Low
+Release Decade,1970,7.64,3.612,-4.028,Balanced,Low
+Release Decade,1960,5.769,2.138,-3.631,Balanced,Low
+Release Decade,1950,4.576,1.558,-3.018,Balanced,Low
+Release Decade,1990,12.491,15.112,2.621,Balanced,Low
+Release Decade,1940,3.286,0.746,-2.541,Balanced,Low
+Release Decade,1980,8.646,8.152,-0.493,Balanced,Low

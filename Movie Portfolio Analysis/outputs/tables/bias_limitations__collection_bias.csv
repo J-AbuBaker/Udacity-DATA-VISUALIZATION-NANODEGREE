@@ -1,0 +1,5 @@
+bias_stage,metric,expected_pct,actual_pct,definition,gap_pct_points,gap_direction,risk_if_unaddressed,why_it_matters
+collection,Released Status Coverage,95.0,99.01,Share of records with status equal to Released.,4.01,Above expectation,Low,Released-state skew can overstate realized revenue potential.
+collection,Financial Completeness (Budget and Revenue),85.0,11.83,Share of movies with both budget and revenue present.,-73.17,Below expectation,High,Incomplete financial fields can bias ROI conclusions toward better-documented titles.
+collection,Audience Coverage (Vote Average and Vote Count),90.0,99.99,Share of movies with valid audience signal fields.,9.99,Above expectation,Low,Sparse audience fields reduce confidence in sentiment-based prioritization.
+collection,Runtime Coverage,95.0,96.0,Share of movies with positive runtime value.,1.0,Above expectation,Low,Missing runtime weakens comparability across production types.

@@ -1,0 +1,6 @@
+metric,top_1pct_share_pct,top_5pct_share_pct,top_10pct_share_pct
+roi,99.881,99.925,99.945
+profit,12.395,37.876,55.19
+vote_count_clean,10.993,33.545,48.993
+revenue_clean,10.696,33.089,48.751
+popularity_clean,8.833,17.977,25.836

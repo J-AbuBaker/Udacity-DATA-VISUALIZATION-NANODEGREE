@@ -1,0 +1,5 @@
+dimension_table,child_rows,distinct_child_movie_ids,linked_rows,orphan_rows,orphan_pct,linkage_pct
+genres,93457,45433,93457,0,0.0,100.0
+production_companies,82333,45433,82333,0,0.0,100.0
+production_countries,55650,45433,55650,0,0.0,100.0
+spoken_languages,57096,45433,57096,0,0.0,100.0

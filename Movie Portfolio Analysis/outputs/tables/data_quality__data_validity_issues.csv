@@ -1,0 +1,6 @@
+priority_rank,check_name,check_group,severity,issue_count,issue_pct,details
+1,invalid_vote_average_range,Validity,high,3,0.007,"Vote average falls outside valid [0, 10] boundaries."
+2,non_positive_revenue,Completeness,medium,38035,83.717,Revenue is missing or non-positive.
+3,non_positive_budget,Completeness,medium,36553,80.455,Budget is missing or non-positive.
+4,implausible_short_runtime,Plausibility,low,1474,3.244,Runtime under 40 minutes may indicate short-form content in feature dataset.
+5,implausible_long_runtime,Plausibility,low,195,0.429,Runtime above 240 minutes should be quality-checked for data entry drift.

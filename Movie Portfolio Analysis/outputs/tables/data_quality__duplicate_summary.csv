@@ -1,0 +1,4 @@
+duplicate_check,duplicate_count,duplicate_pct,detail
+Duplicate Movie IDs,0,0.0,Exact duplicates on the primary movie identifier.
+Potential Duplicate Titles in Same Year,101,0.222,Possible duplicate entities based on normalized title and release year.
+Repeated Titles Across Years,5551,12.218,Title reuse (sequels/remakes) that can blur entity-level analysis without keys.

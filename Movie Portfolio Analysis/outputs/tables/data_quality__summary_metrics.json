@@ -1,0 +1,10 @@
+{
+  "rows_total": 45433.0,
+  "rows_filtered": 6035.0,
+  "filter_pass_rate_pct": 13.28,
+  "mean_completeness_score": 0.7592,
+  "invalid_release_dates": 0.0,
+  "high_risk_validation_checks": 1.0,
+  "max_representation_gap_pct_points": 52.634,
+  "overall_quality_score_pct": 87.38
+}

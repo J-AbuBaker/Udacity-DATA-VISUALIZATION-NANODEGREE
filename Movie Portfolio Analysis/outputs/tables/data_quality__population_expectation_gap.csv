@@ -1,0 +1,5 @@
+metric,expected_pct,actual_pct,definition,gap_pct_points,gap_direction
+Released Status Coverage,95.0,99.01,Share of records with status equal to Released.,4.01,Above expectation
+Financial Completeness (Budget and Revenue),85.0,11.83,Share of movies with both budget and revenue present.,-73.17,Below expectation
+Audience Coverage (Vote Average and Vote Count),90.0,99.99,Share of movies with valid audience signal fields.,9.99,Above expectation
+Runtime Coverage,95.0,96.0,Share of movies with positive runtime value.,1.0,Above expectation

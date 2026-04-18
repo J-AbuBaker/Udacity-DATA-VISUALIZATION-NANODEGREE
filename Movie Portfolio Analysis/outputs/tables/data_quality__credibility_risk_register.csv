@@ -1,0 +1,7 @@
+priority_rank,risk_name,evidence_metric,current_value,severity,business_impact,recommended_action
+1,Filter-Induced Representativeness Shift,Portfolio size change after governance filters,-86.72,high,Recommendations may under-represent long-tail titles excluded by quality filters.,Maintain dual reporting: decision-grade core plus exploratory long-tail appendix.
+2,Financial Coverage Gap,Financial completeness versus expectation,-73.17,high,ROI and profitability estimates can be biased toward better-documented titles.,Flag financial-incomplete records and publish confidence caveats in all return metrics.
+3,Sample Imbalance Risk,Largest category share divergence between raw and filtered,52.63,high,Overrepresented segments may dominate policy decisions disproportionately.,Introduce stratified readouts and monitor imbalance score by dimension.
+4,Outlier Dominance in Core Metrics,Highest outlier burden metric: weighted_rating,17.02,high,A small extreme tail can dominate means and inflate projected upside.,Use median and percentile guardrails in executive KPIs and forecasts.
+5,High-Severity Validation Burden,Aggregate issue rate for critical/high checks,0.01,low,Inconsistent values may distort trend and segment comparisons.,Prioritize remediation backlog by severity and rerun diagnostics on each batch update.
+6,Dimension Join Orphan Risk,Maximum orphan rate across child tables,0.0,low,Segment-level attribution may exclude records with missing links.,Backfill unmatched keys and monitor orphan rate as an operating KPI.

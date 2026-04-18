@@ -1,0 +1,16 @@
+release_year,revenue_yoy_pct,movie_count_yoy_pct,break_signal
+1915.0,inf,0.0,Revenue shock
+1921.0,inf,0.0,Revenue shock
+1925.0,inf,100.0,Revenue shock
+1927.0,inf,100.0,Revenue shock
+1931.0,inf,300.0,Revenue shock
+1933.0,inf,50.0,Revenue shock
+1935.0,-100.0,200.0,Output shock
+1936.0,inf,-66.66666666666667,Revenue shock
+1937.0,2075.5939529411767,100.0,Revenue shock
+1944.0,inf,500.0,Revenue shock
+1948.0,inf,25.0,Revenue shock
+1950.0,44966.13509874251,250.0,Revenue shock
+1953.0,895.7539245531372,200.0,Revenue shock
+1962.0,-2.957238881611912,77.77777777777777,Output shock
+1966.0,-88.15095267570476,75.0,Revenue shock

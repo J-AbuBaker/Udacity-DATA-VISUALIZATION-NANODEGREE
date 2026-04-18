@@ -1,0 +1,7 @@
+bias_stage,metric,before_filter,after_filter,shift_pct,risk_if_unaddressed,why_it_matters
+processing,Average Vote Count,109.936,727.6008,561.84,High,Shift in this metric changes baseline comparability between raw and modeled data.
+processing,Financial Completeness Share,11.8306,62.9163,431.81,High,Shift in this metric changes baseline comparability between raw and modeled data.
+processing,Median ROI,1.0572,1.458,37.909,High,Shift in this metric changes baseline comparability between raw and modeled data.
+processing,Average Weighted Rating,5.7249,6.1814,7.973,Low,Shift in this metric changes baseline comparability between raw and modeled data.
+processing,Released Share,99.0139,100.0,0.996,Low,Shift in this metric changes baseline comparability between raw and modeled data.
+processing,Portfolio Size,45433.0,6035.0,-86.717,High,Filter rules materially alter representativeness of the analytic subset.

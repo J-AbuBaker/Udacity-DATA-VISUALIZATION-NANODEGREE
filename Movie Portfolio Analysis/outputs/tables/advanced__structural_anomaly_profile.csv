@@ -1,0 +1,4 @@
+anomaly_type,anomaly_short,orientation,movie_count,share_pct,total_revenue,total_profit,total_budget,profitable_share_pct,impact_pct,exposure_pct,expected_value_score,low_sample_flag,interpretation
+"Low budget, high return outliers",Low Budget / High Return,Opportunity,239,3.96023198011599,19225263883.0,18548118869.0,677145014.0,100.0,5.6751201894105,4.006972608300559,0.22474792465105378,False,Small-budget bets can create outsized return pockets.
+"High budget, low return tail",High Budget / Low Return,Risk,15,0.24855012427506215,620603864.0,-1404487812.0,2025091676.0,0.0,-1.260956212667288,1.260956212667288,-0.003134108233638661,True,Large-capital projects can still underperform materially.
+"Low confidence, high revenue cases",Low Confidence / High Revenue,Investigate,2,0.033140016570008285,634449049.0,438449049.0,196000000.0,100.0,-0.13223329345056767,0.13223329345056767,-4.3822135360585806e-05,True,Revenue spikes can occur despite weak audience certainty signals.

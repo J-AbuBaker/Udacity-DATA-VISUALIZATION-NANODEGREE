@@ -1,0 +1,7 @@
+relationship,metric,value,sample_size
+Budget vs Revenue,spearman_r,0.67053203686918,3797
+Weighted Rating vs Revenue,spearman_r,0.14230272889914108,4392
+Audience Confidence vs Revenue,spearman_r,0.4574770635836294,4392
+Vote Count vs Revenue,spearman_r,0.6584931190165383,4392
+Popularity vs Revenue,spearman_r,0.417616978993876,4392
+Runtime vs Weighted Rating,spearman_r,0.33411991451569173,6031

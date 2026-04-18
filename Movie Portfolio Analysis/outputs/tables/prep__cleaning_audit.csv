@@ -1,0 +1,6 @@
+table,input_rows,output_rows,rows_removed,invalid_movie_ids_removed,duplicate_movie_ids_removed
+movies_metadata,45463.0,45433.0,30.0,0.0,30.0
+genres,93536.0,93457.0,79.0,0.0,0.0
+production_companies,82423.0,82333.0,90.0,0.0,0.0
+production_countries,55708.0,55650.0,58.0,0.0,0.0
+spoken_languages,57132.0,57096.0,36.0,0.0,0.0

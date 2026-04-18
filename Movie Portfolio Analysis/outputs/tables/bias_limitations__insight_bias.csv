@@ -1,0 +1,4 @@
+bias_stage,bias_name,evidence,risk_if_unaddressed,mitigation
+insight,Correlation interpreted as causation,"Budget, ratings, and revenue are associated but observational data cannot isolate treatment effects.",High,Frame relationships as hypotheses and validate with controlled experiments or quasi-experimental designs.
+insight,Survivorship in high-revenue titles,Heavy-tailed revenue distribution amplifies blockbuster influence on means.,Medium,"Use median and percentile KPIs in decision rules, not only averages."
+insight,Metadata quality heterogeneity,"Low-completeness records are less likely to pass filters, narrowing sample breadth.",Medium,Publish confidence bands and maintain a parallel exploratory view of excluded records.

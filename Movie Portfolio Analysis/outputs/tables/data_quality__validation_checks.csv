@@ -1,0 +1,11 @@
+check_name,check_group,severity,issue_count,issue_pct,details,status
+duplicate_movie_ids,Uniqueness,critical,0,0.0,Duplicate movie IDs create counting and join ambiguity.,PASS
+invalid_vote_average_range,Validity,high,3,0.007,"Vote average falls outside valid [0, 10] boundaries.",FAIL
+invalid_release_dates,Timeliness,high,0,0.0,Rows with non-empty release date text that failed parsing.,PASS
+negative_vote_count,Validity,high,0,0.0,Vote count should never be negative.,PASS
+non_positive_revenue,Completeness,medium,38035,83.717,Revenue is missing or non-positive.,FAIL
+non_positive_budget,Completeness,medium,36553,80.455,Budget is missing or non-positive.,FAIL
+future_release_dates,Timeliness,medium,0,0.0,Future-dated releases may reflect pre-release metadata in mixed-state records.,PASS
+high_votes_with_non_positive_revenue,Cross-Field Logic,medium,0,0.0,High audience activity with non-positive revenue can signal reporting incompleteness.,PASS
+implausible_short_runtime,Plausibility,low,1474,3.244,Runtime under 40 minutes may indicate short-form content in feature dataset.,FAIL
+implausible_long_runtime,Plausibility,low,195,0.429,Runtime above 240 minutes should be quality-checked for data entry drift.,FAIL

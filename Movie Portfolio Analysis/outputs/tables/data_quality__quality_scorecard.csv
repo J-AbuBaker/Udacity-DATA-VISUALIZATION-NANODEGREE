@@ -1,0 +1,8 @@
+quality_dimension,score_pct,status_note,health_band
+Completeness,75.92,Coverage of critical analytical fields.,Acceptable
+Validity,85.99,Rule-based value plausibility and schema conformance.,Acceptable
+Integrity,100.0,Join linkage quality across normalized dimensions.,Strong
+Uniqueness,100.0,Primary-key and entity duplication exposure.,Strong
+Representativeness,76.2,Sample balance versus raw population structure.,Acceptable
+Outlier Stability,86.15,Sensitivity to heavy tails and extreme values.,Acceptable
+Overall Data Credibility,87.38,Composite average across quality dimensions.,Acceptable

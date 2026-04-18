@@ -1,0 +1,2 @@
+model,slope,intercept,r_squared,sample_size
+log10(revenue) ~ log10(budget),0.7676950274889612,2.040804071378171,0.39728694244976326,3797

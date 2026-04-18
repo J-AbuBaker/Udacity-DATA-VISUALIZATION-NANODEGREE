@@ -1,0 +1,5 @@
+missingness_band,field_count,field_share_pct
+Trace (0-1%),26,41.935
+No Missingness,24,38.71
+Critical (>50%),10,16.129
+Low (1-5%),2,3.226

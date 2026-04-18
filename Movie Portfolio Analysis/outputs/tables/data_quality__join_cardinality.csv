@@ -1,0 +1,5 @@
+dimension_table,linked_movies,unlinked_movies,multi_link_movies,avg_links_per_linked_movie,p95_links_per_movie,max_links_per_movie,multi_link_movie_pct
+genres,45433,0,28439,2.057,4.0,8.0,62.595
+production_companies,45433,0,16992,1.812,5.0,26.0,37.4
+spoken_languages,45433,0,7891,1.257,3.0,19.0,17.368
+production_countries,45433,0,7017,1.225,2.0,25.0,15.445

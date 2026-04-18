@@ -1,0 +1,4 @@
+profile,description,size
+Expected population,"Global feature-film catalog with broad release states, complete financial and audience coverage.",Unknown (population)
+Observed raw sample,Rows present in source metadata tables before governance filters.,45433
+Filtered analytical sample,Released movies meeting completeness and minimum-vote thresholds.,6035
