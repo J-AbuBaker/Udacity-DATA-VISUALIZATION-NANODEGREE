@@ -1,5 +1,8 @@
 # Strategic Business Performance Dashboard (FY2018)
 
+**▶ [View the interactive Tableau dashboard](https://public.tableau.com/app/profile/.jameel.abu.baker./viz/SuperstoreDashboared/GlobalSuperstore2018StrategicPerformanceOverview)** · [PDF report](./Strategic_Business_Performance_2018.pdf)
+
+
 ## Business Context
 Executive leadership needed a single view of growth quality, not only growth magnitude, for FY2018 performance management.
 

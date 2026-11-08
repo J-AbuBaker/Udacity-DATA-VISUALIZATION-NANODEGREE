@@ -1,5 +1,8 @@
 # AI Chatbot Performance and User Satisfaction Analysis
 
+**▶ [View the interactive Tableau dashboard](https://public.tableau.com/app/profile/.jameel.abu.baker./viz/Project1_17729986301360/AIChatbotPerformanceUserSatisfactionInsights)** · [PDF report](./AI_Chatbot_Interaction.pdf)
+
+
 ## Business Context
 This project evaluates whether an AI chatbot can scale without degrading user experience, and where product teams should prioritize improvement.
 

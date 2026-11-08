@@ -16,9 +16,9 @@ It highlights practical experience in executive reporting, analytical communicat
 
 | Project | Domain Focus | Tools | Documentation | Primary Deliverable |
 |---|---|---|---|---|
-| AI Chatbot Performance Analysis | Product performance and user satisfaction | Tableau Public | [Project README](./AI%20Chatbot%20Performance%20Analysis/README.md) | [AI_Chatbot_Interaction.pdf](./AI%20Chatbot%20Performance%20Analysis/AI_Chatbot_Interaction.pdf) |
-| Movie Portfolio Analysis | Portfolio performance, quality controls, and governance | Python analytics workflow | [Project README](./Movie%20Portfolio%20Analysis/README.md) | Analysis outputs and report files in project folder |
-| Strategic Business Performance Dashboard 2018 | Executive KPI tracking and margin diagnostics | Tableau Public | [Project README](./Strategic%20Business%20Performance%20Dashboard%202018/README.md) | [Strategic_Business_Performance_2018.pdf](./Strategic%20Business%20Performance%20Dashboard%202018/Strategic_Business_Performance_2018.pdf) |
+| AI Chatbot Performance Analysis | Product performance and user satisfaction | Tableau Public | [Project README](./AI%20Chatbot%20Performance%20Analysis/README.md) | [Live dashboard](https://public.tableau.com/app/profile/.jameel.abu.baker./viz/Project1_17729986301360/AIChatbotPerformanceUserSatisfactionInsights) · [PDF](./AI%20Chatbot%20Performance%20Analysis/AI_Chatbot_Interaction.pdf) |
+| Movie Portfolio Analysis | Portfolio performance, quality controls, and governance | Python, Tableau, PowerPoint | [Project README](./Movie%20Portfolio%20Analysis/README.md) | [Executive deck](./Movie%20Portfolio%20Analysis/outputs/slides/Portfolio%20Allocation%20Strategy%20Executive%20Decision%20Brief.pdf) · analysis outputs |
+| Strategic Business Performance Dashboard 2018 | Executive KPI tracking and margin diagnostics | Tableau Public | [Project README](./Strategic%20Business%20Performance%20Dashboard%202018/README.md) | [Live dashboard](https://public.tableau.com/app/profile/.jameel.abu.baker./viz/SuperstoreDashboared/GlobalSuperstore2018StrategicPerformanceOverview) · [PDF](./Strategic%20Business%20Performance%20Dashboard%202018/Strategic_Business_Performance_2018.pdf) |
 | World Bank Energy Environment Economy Story | Global development and sustainability storytelling | Flourish Studio | [Project README](./World%20Bank%20Energy%20Environment%20Economy%20Story/README.md) | [Interactive Story](https://public.flourish.studio/story/3644820/) |
 
 ## Core Capabilities Demonstrated

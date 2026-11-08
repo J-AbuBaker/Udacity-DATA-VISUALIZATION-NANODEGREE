@@ -1,5 +1,8 @@
 # Movie Portfolio Analytics Platform
 
+**▶ [Executive decision deck (PDF)](./outputs/slides/Portfolio%20Allocation%20Strategy%20Executive%20Decision%20Brief.pdf)** · [PowerPoint source](./outputs/slides/Portfolio%20Allocation%20Strategy%20Executive%20Decision%20Brief.pptx)
+
+
 ## Business Context
 This project supports portfolio planning decisions for a movie studio or investment team.
 
